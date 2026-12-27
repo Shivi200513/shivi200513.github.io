@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Shivangi Mittal</title>
+    <meta
+      name="description"
+      content="Computer science student at the University of Washington Bothell. Projects in algorithms, text analysis and web apps."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Onest:wght@400;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="maze" aria-hidden="true"></canvas>
+    <nav id="dots" aria-label="Sections">
+      <a href="#hero" aria-label="Home"></a><a href="#projects" aria-label="Projects"></a
+      ><a href="#about" aria-label="About"></a><a href="#contact" aria-label="Contact"></a>
+    </nav>
+    <section class="slide" id="hero">
+      <h1 class="sr">Shivangi Mittal</h1>
+      <div class="under">
+        <div>
+          <p class="big">
+            I'm a computer science student at the University of Washington Bothell. I build algorithms from
+            scratch and turn them into things people can use.
+          </p>
+          <nav class="links">
+            <a class="btn main" href="#projects">See my projects</a
+            ><a class="btn" href="https://github.com/Shivi200513">GitHub</a
+            ><a class="btn" href="#contact">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+    <section class="slide" id="projects">
+      <h2 class="pop">My projects</h2>
+      <div id="panel">
+        <button class="tile pop" data-open="privacy" style="--i: 1">
+          <svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect x="80" y="18" width="140" height="170" rx="10" fill="var(--paper)" />
+            <g fill="var(--soft)">
+              <rect x="98" y="38" width="104" height="8" rx="4" />
+              <rect x="98" y="78" width="90" height="8" rx="4" />
+              <rect x="98" y="118" width="104" height="8" rx="4" />
+            </g>
+            <rect x="94" y="54" width="84" height="16" rx="5" fill="var(--hot)" />
+            <rect x="94" y="94" width="108" height="16" rx="5" fill="var(--sun)" />
+            <circle
+              cx="214"
+              cy="92"
+              r="32"
+              fill="color-mix(in srgb,var(--mid) 53%,transparent)"
+              stroke="var(--sun)"
+              stroke-width="8"
+            />
+            <path d="M237 115l28 28" stroke="var(--sun)" stroke-width="12" stroke-linecap="round" /></svg
+          ><span
+            ><b>Privacy Policy Explainer</b
+            ><small>See what a policy really collects. My capstone.</small></span
+          >
+        </button>
+        <button class="tile pop" data-open="path" style="--i: 2">
+          <svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="var(--mid)">
+              <rect x="60" y="0" width="34" height="92" rx="6" />
+              <rect x="128" y="52" width="34" height="98" rx="6" />
+              <rect x="198" y="0" width="34" height="88" rx="6" />
+            </g>
+            <path
+              d="M24 36V112H111V30H180V112H266V44"
+              fill="none"
+              stroke="var(--hot)"
+              stroke-width="14"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              opacity=".45"
+            />
+            <path
+              d="M24 36V112H111V30H180V112H266V44"
+              fill="none"
+              stroke="var(--ink)"
+              stroke-width="5"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            />
+            <circle cx="24" cy="36" r="11" fill="var(--hot)" />
+            <circle cx="266" cy="44" r="11" fill="var(--sun)" /></svg
+          ><span><b>Pathfinding Engine</b><small>Dijkstra's algorithm, built for big graphs</small></span>
+        </button>
+        <button class="tile pop" data-open="huffman" style="--i: 3">
+          <svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <path
+              d="M150 24L90 68M150 24L210 68M90 68L56 118M90 68L124 118M210 68L176 118M210 68L244 118"
+              stroke="var(--soft)"
+              stroke-width="4"
+            />
+            <g fill="var(--hot)">
+              <circle cx="150" cy="24" r="12" />
+              <circle cx="90" cy="68" r="11" />
+              <circle cx="210" cy="68" r="11" />
+            </g>
+            <g fill="var(--sun)">
+              <circle cx="56" cy="118" r="18" />
+              <circle cx="124" cy="118" r="14" />
+              <circle cx="176" cy="118" r="12" />
+              <circle cx="244" cy="118" r="10" />
+            </g></svg
+          ><span><b>File Compression</b><small>Huffman coding in C++, down to single bits</small></span>
+        </button>
+        <button class="tile pop" data-open="tides" style="--i: 4">
+          <svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <circle cx="222" cy="44" r="24" fill="var(--paper)" />
+            <path d="M0 92q38-40 75 0t75 0 75 0 75 0V150H0z" fill="var(--mid)" />
+            <path d="M-20 106q38-36 75 0t75 0 75 0 75 0 75 0V150H-20z" fill="var(--hot)" />
+            <path d="M-45 122q38-30 75 0t75 0 75 0 75 0 75 0V150H-45z" fill="var(--sun)" /></svg
+          ><span><b>Tide Prediction</b><small>Live tides for 6 US coastal locations</small></span>
+        </button>
+        <button class="tile pop" data-open="processing" style="--i: 5">
+          <svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g id="art" fill="none" stroke-width="3"></g></svg
+          ><span><b>Processing4</b><small>New features for an open-source art tool</small></span>
+        </button>
+        <button class="tile pop" data-open="skyhigh" style="--i: 6">
+          <svg id="roof" viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <path d="M150 40L262 84 150 128 38 84z" fill="var(--paper)" />
+            <path d="M38 84L150 128V190L38 146z" fill="var(--mid)" />
+            <path d="M262 84L150 128V190L262 146z" fill="var(--deep)" />
+            <g fill="var(--mid)" stroke="var(--ink)" stroke-width="1.5">
+              <path d="M150 50l36 14-26 10-36-14z" />
+              <path d="M112 65l36 14-26 10-36-14z" />
+              <path d="M194 67l36 14-26 10-36-14z" />
+            </g>
+            <g fill="var(--leaf)">
+              <circle cx="136" cy="102" r="9" />
+              <circle cx="156" cy="108" r="8" />
+              <circle cx="158" cy="92" r="8" />
+              <circle cx="178" cy="100" r="9" />
+            </g>
+            <circle cx="256" cy="28" r="15" fill="var(--sun)" /></svg
+          ><span><b>SkyHigh Bloom</b><small>An iOS app for greener rooftops</small></span>
+        </button>
+      </div>
+    </section>
+    <section class="slide" id="about">
+      <h2 class="pop">About me</h2>
+      <div id="facts">
+        <div class="glass pop" style="--i: 1">
+          <p class="num">May 2027</p>
+          <h3>When I graduate</h3>
+          <p>B.S. in Computer Science and Software Engineering, University of Washington Bothell. GPA 3.7.</p>
+        </div>
+        <div class="glass pop" style="--i: 2">
+          <p class="num">3 times</p>
+          <h3>On the Dean's List</h3>
+          <p>2023, 2025 and 2026. I also won the Build with AI Award from Google Developers Group in 2025.</p>
+        </div>
+        <div class="glass pop" style="--i: 3">
+          <p class="num">Big data</p>
+          <h3>What excites me most</h3>
+          <p>
+            Large-scale data problems, where the right algorithm and careful use of memory make all the
+            difference.
+          </p>
+        </div>
+      </div>
+      <section id="tape" aria-label="What I work with"><div></div></section>
+    </section>
+ 
+    <section class="slide" id="contact">
+      <h2 class="pop" style="font-size: clamp(42px, 10vw, 140px)">Let's talk</h2>
+      <div class="pop" style="--i: 1">
+        <a
+          href="mailto:mittal.shivi0513@gmail.com"
+          style="
+            display: inline-block;
+            font:
+              500 clamp(15px, 2.5vw, 32px)/1.3 Unbounded,
+              sans-serif;
+            color: var(--sun);
+            overflow-wrap: anywhere;
+            padding: 10px 0;
+            margin-bottom: 24px;
+          "
+          >mittal.shivi0513@gmail.com</a
+        >
+        <div class="links">
+          <a class="btn main" href="https://github.com/Shivi200513">GitHub</a
+          ><a class="btn" href="#hero">Back to the top</a>
+        </div>
+      </div>
+    </section>
+    <dialog id="d-privacy" aria-labelledby="t1">
+      <h2 id="t1">Privacy Policy Explainer</h2>
+      <p class="lead">
+        Paste in a privacy policy and see what it collects, who receives it, and the exact sentence that says
+        so.
+      </p>
+      <p class="tools">Python, Flask, pytest, HTML, JavaScript. Autumn 2026 to present.</p>
+      <div class="part">
+        <div class="nums">
+          <div><b>8</b>data types and 4 kinds of recipient</div>
+          <div><b>140+</b>pytest tests</div>
+          <div><b>20</b>real policies checked by hand</div>
+          <div><b>81%</b>right or close on unseen policies</div>
+        </div>
+        <p class="small">
+          Measured on 224 hand-checked results, on the first run of each unseen group. 76% were exactly right.
+        </p>
+      </div>
+      <div class="part glass split">
+        <div>
+          <h3>Try the idea</h3>
+          <label for="policy">Edit this sample policy</label
+          ><textarea id="policy" spellcheck="false">
+We collect your email address and phone number when you sign up. Our app uses your precise location to show nearby stores. We do not collect your contacts. We may share your browsing history with advertisers.</textarea>
+          <p class="small" style="margin: 10px 0 0">
+            A tiny demo made for this page. The real app does much more.
+          </p>
+        </div>
+        <ul id="found" aria-live="polite"></ul>
+      </div>
+      <div class="part trio">
+        <div class="glass">
+          <h3>How it works</h3>
+          <p>
+            It cleans the page, splits it into sentences and matches whole words with rules. The same policy
+            always gives the same answer, and every answer can be checked.
+          </p>
+        </div>
+        <div class="glass">
+          <h3>The tricky part</h3>
+          <p>
+            Policies also say what they don't do. The analyzer handles negation, so "we do not sell your
+            location" isn't counted against a company.
+          </p>
+        </div>
+        <div class="glass">
+          <h3>What feedback changed</h3>
+          <p>
+            A user survey and 2 expert reviews led me to add the evidence display, an exposure level and a
+            personal-identifier category based on NIST SP 800-122.
+          </p>
+        </div>
+      </div>
+      <div class="part">
+        <h3>What's next</h3>
+        <p>
+          In Winter 2027 I'm adding automatic scoring against expert annotations and a comparison with a
+          trained classifier.
+        </p>
+      </div>
+    </dialog>
+ 
+    <dialog id="d-path" aria-labelledby="t2">
+      <h2 id="t2">Pathfinding Engine</h2>
+      <p class="lead">
+        Dijkstra's algorithm, written from scratch in Java to find the shortest route through very large
+        graphs.
+      </p>
+      <p class="tools">Java, algorithms, data structures</p>
+      <div class="part trio">
+        <div class="glass">
+          <h3>Fast</h3>
+          <p>A min-heap priority queue always picks the closest point next, which gives O(E log V) time.</p>
+        </div>
+        <div class="glass">
+          <h3>Light on memory</h3>
+          <p>
+            Large input files are streamed in piece by piece, so they never have to fit in memory all at once.
+          </p>
+        </div>
+        <div class="glass">
+          <h3>Tested</h3>
+          <p>Unit tests cover the edge cases, which made bugs much quicker to find.</p>
+        </div>
+      </div>
+      <div class="part glass">
+        <h3>Watch it find the way</h3>
+        <p id="hint">
+          Move your mouse to change the finish. Click a square to add or remove a wall. On a phone, tap an
+          open square to move the finish.
+        </p>
+        <canvas
+          id="grid"
+          role="img"
+          aria-label="A grid of walls with the shortest route drawn through it"
+        ></canvas>
+        <p id="route" style="font-weight: 600; margin: 16px 0" aria-live="off"></p>
+        <button id="remix">New walls</button>
+        <p class="small" style="margin: 16px 0 0">
+          Live demo made for this page in JavaScript, using the same algorithm.
+        </p>
+      </div>
+    </dialog>
+ 
+    <dialog id="d-huffman" aria-labelledby="t3">
+      <h2 id="t3">Lossless File Compression</h2>
+      <p class="lead">
+        A complete Huffman coding system in C++, from counting characters and building the tree to writing and
+        reading individual bits.
+      </p>
+      <p class="tools">C++, trees, memory management, Valgrind</p>
+      <div class="part glass split">
+        <div>
+          <h3>Grow a tree</h3>
+          <label for="msg">Type anything</label
+          ><input id="msg" maxlength="40" value="shivangi mittal" autocomplete="off" spellcheck="false" />
+          <p id="bits" aria-hidden="true"></p>
+          <p id="saved" aria-live="polite"></p>
+          <p class="small" style="margin: 0">
+            Live demo made for this page. It counts the message only, without the code table.
+          </p>
+        </div>
+        <canvas id="tree" role="img" aria-label="A rotating 3D Huffman tree of the text you typed"></canvas>
+      </div>
+      <div class="part trio">
+        <div class="glass">
+          <h3>How it saves space</h3>
+          <p>
+            Common characters sit near the top of the tree and get short codes. Rare ones sit lower and get
+            longer codes.
+          </p>
+        </div>
+        <div class="glass">
+          <h3>No memory leaks</h3>
+          <p>I profiled the program with Valgrind and removed every leak it found.</p>
+        </div>
+        <div class="glass">
+          <h3>Nothing lost</h3>
+          <p>Unit tests check that what goes in is exactly what comes out, edge cases included.</p>
+        </div>
+      </div>
+    </dialog>
+ 
+    <dialog id="d-tides" aria-labelledby="t4">
+      <h2 id="t4">Real-Time Tide Prediction</h2>
+      <p class="lead">
+        A web app I built and deployed that computes and charts tides for 6 US coastal locations, right in the
+        browser.
+      </p>
+      <p class="tools">HTML, JavaScript, performance testing</p>
+      <div class="part glass split">
+        <canvas
+          id="sea"
+          role="img"
+          aria-label="A 3D sea rising and falling, with the sun and an orbiting moon above it"
+        ></canvas>
+        <div>
+          <h3>Move the moon</h3>
+          <label for="moon"><span id="day"></span></label
+          ><input type="range" id="moon" min="0" max="29" value="2" />
+          <p id="phase"></p>
+          <p class="small" style="margin: 0">
+            A simplified two-wave model made for this page, not to scale and not a forecast.
+          </p>
+        </div>
+      </div>
+      <div class="part trio">
+        <div class="glass">
+          <h3>All in the browser</h3>
+          <p>The app handles the data for every location on the visitor's own device.</p>
+        </div>
+        <div class="glass">
+          <h3>Measured, not guessed</h3>
+          <p>I benchmarked several algorithms, kept the best performer and wrote down why.</p>
+        </div>
+        <div class="glass">
+          <h3>Easy to extend</h3>
+          <p>Clean, well-commented code makes it simple to add to later.</p>
+        </div>
+      </div>
+    </dialog>
+ 
+    <dialog id="d-processing" aria-labelledby="t5">
+      <h2 id="t5">Processing4</h2>
+      <p class="lead">
+        I contributed new features to Processing4, an open-source creative coding platform used around the
+        world.
+      </p>
+      <p class="tools">Java, GitHub, team engineering</p>
+      <svg class="pic part" viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <use href="#art" />
+      </svg>
+      <div class="part trio">
+        <div class="glass">
+          <h3>A real codebase</h3>
+          <p>I worked inside a large existing project and followed its engineering standards.</p>
+        </div>
+        <div class="glass">
+          <h3>Testing and docs</h3>
+          <p>
+            I led testing and technical documentation for the features we shipped, so users had clear
+            guidance.
+          </p>
+        </div>
+        <div class="glass">
+          <h3>Working as a team</h3>
+          <p>Feature branches, pull requests and documentation updates kept everyone's work in sync.</p>
+        </div>
+      </div>
+    </dialog>
+ 
+    <dialog id="d-skyhigh" aria-labelledby="t6">
+      <h2 id="t6">SkyHigh Bloom</h2>
+      <p class="lead">
+        An iOS app that looks at a rooftop and recommends a solar panel layout and crops that would grow
+        there. Built at the UWB Hackathon by a team of 4.
+      </p>
+      <p class="tools">Swift, Python, Google Maps API, Google Gemini API</p>
+      <svg class="pic part" viewBox="0 0 300 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <use href="#roof" />
+      </svg>
+      <div class="part trio">
+        <div class="glass">
+          <h3>My role</h3>
+          <p>
+            I led UI/UX design and worked across the Swift front end and Python backend to get the two
+            talking.
+          </p>
+        </div>
+        <div class="glass">
+          <h3>What it tells you</h3>
+          <p>The best panel layout, crops that suit the location and weather, and a sustainability score.</p>
+        </div>
+        <div class="glass">
+          <h3>Using AI</h3>
+          <p>
+            Gemini powers an agriculture news feed and a donations feature that connects people to local
+            resource centers.
+          </p>
+        </div>
+      </div>
+    </dialog>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+ 
